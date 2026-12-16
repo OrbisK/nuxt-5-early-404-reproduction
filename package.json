@@ -1,0 +1,14 @@
+{
+  "name": "nuxt-early404-recursion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "preview": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nitro": "3.0.261211-rc",
+    "nuxt": "5.0.0-alpha.0",
+    "vue-router": "^5.7.1"
+  }
+}
