@@ -1,7 +1,3 @@
 <template>
-  <p>Hello {{ user?.name ?? 'guest' }}</p>
+  <p>home</p>
 </template>
-
-<script setup lang="ts">
-const user = useState<{ name: string } | null>('user')
-</script>
