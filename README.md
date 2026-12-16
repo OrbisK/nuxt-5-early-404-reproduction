@@ -59,8 +59,8 @@ Any plugin that fetches a same-origin path without a page therefore loops:
 
 ## Related
 
-- #37567: turned early 404 on by default.
-- #35505 (open PR) / #14178: generic recursive-SSR-fetch detection. It would turn
+- nuxt/nuxt#37567: turned early 404 on by default.
+- nuxt/nuxt#35505 (open PR) / nuxt/nuxt#14178: generic recursive-SSR-fetch detection. It would turn
   the crash into a 508, but plugins would still run on the server under
   `ssr: false`.
-- #35320 (open PR) / #20909: skip plugins during server error renders.
+- nuxt/nuxt#35320 (open PR) / nuxt/nuxt#20909: skip plugins during server error renders.
